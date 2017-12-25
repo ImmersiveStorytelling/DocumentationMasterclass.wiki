@@ -5,3 +5,4 @@
 > #### [HPV_Node](https://github.com/ImmersiveStorytelling/Documentation/wiki/HPV_Node)
 > #### [User Input](https://github.com/ImmersiveStorytelling/Documentation/wiki/User-Input)
 > #### [Video Script](https://github.com/ImmersiveStorytelling/Documentation/wiki/Video-script)
+#### [Tips & Tricks](https://github.com/ImmersiveStorytelling/Documentation/wiki/Tips-&-Tricks)
