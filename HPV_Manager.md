@@ -2,7 +2,7 @@ With this class, its possible to control all current active videos.
 As you can see, all public function implementations can be used to play, pause, resume, set the speed...  
 
 Let's take a look at an example.  
-If I'd like to start my video at a certain point, make it play in reverse, double the speed and pause it in the middel of the video, I should take following steps.  
+If I'd like to start my video at a certain point, make it play in reverse, double the speed and pause it in the middle of the video, I should take following steps.  
 
 ```javascript
 HPV_Manager mgr = new HPV_Manager();
