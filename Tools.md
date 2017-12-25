@@ -17,8 +17,11 @@ Using the FFmpeg-tool:
     1. Open your terminal
     2. `cd` to the location of your .mp4 file you want to convert
     3. Using `mkdir {folderName}` you can create a folder where FFmpeg should save the image sequences it creates
-    4. The `ffmpeg -i videoToConvert.mp4 -f image2 /pathToFolder/nameOfImageSequence-%06d.png` command will start FFmpeg converting the .mp4 video to an image sequence.
+    4. The `ffmpeg -i videoToConvert.mp4 -f image2 /pathToFolder/nameOfImageSequence-%06d.png` command will start FFmpeg converting the .mp4 video to an image sequence. <br><br>
 
+**NOTE:**  
+On Windows 8 or lower, you should download FFmpeg from [this](https://www.ffmpeg.org/download.html) website.  
+On Linux/OSX, depending on your system, it is possible you should install FFmpeg through you package manager.
 ***
 
 ## HPVCreator
