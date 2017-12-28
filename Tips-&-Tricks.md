@@ -6,7 +6,7 @@ Because of the heavy load on your hard drive, it may be possible that a normal H
 When you shoot a video with the Garmin camera it will record in 29.97 fps, wich is an American standard.  
 When you convert the .mp4 file to a .hpv file, you should pay attention to that.  
 You have two possible solutions:  
-  1. In the HPVCreator-tool, you choose an fps of 30. Because you can't choose 29.97m the video will be played a little faster, but you won't be able to see that normally.  
+  1. In the HPVCreator-tool, you choose an fps of 30. Because you can't choose 29.97 the video will be played a little faster, but you won't be able to see that normally.  
 	2. In Unity, you can set the speed of the video to 1.1988 to match the exact speed of the original video. You can do this through the HPV_Manager.  
 ***
 ## Ubuntu sub-system  
