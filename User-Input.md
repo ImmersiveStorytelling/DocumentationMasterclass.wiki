@@ -9,6 +9,20 @@ With `v.x`, `v.y` and `v.z` you can use the angles on each axis.
 ***
 
 ### Controller input  
+With the following code, you can allow a user to make decisions through the touchpad of a controller.  
+
+``` javascript
+device = SteamVR_Controller.Input((int)trackedObj.index);
+if (device.GetPressDown(SteamVR_Controller.ButtonMask.Touchpad))
+{
+    Vector2 touchpad = (device.GetAxis(EVRButtonId.k_EButton_Axis0));
+    if (touchpad.y > 0.7) { } //up
+    if (touchpad.y < -0.7) { } //down
+    if (touchpad.x > 0.7) { } //right
+    if (touchpad.x < -0.7) { } //left
+    if (device.GetPressUp(SteamVR_Controller.ButtonMask.Touchpad)) { } //release
+}
+```
 
 ***
 
