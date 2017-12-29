@@ -29,7 +29,7 @@ if (device.GetPressDown(SteamVR_Controller.ButtonMask.Touchpad))
 ### Keyboard input  
 Keyboard input is the simplest input source of them all.  
 For example, if you want something to happen when the spacebar is pressed, you could use following code:  
-``` javascripts
+``` javascript
 if (Input.GetKeyDown("space"))
 {
     //action to be taken when spacebar pressed
