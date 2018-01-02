@@ -5,10 +5,10 @@ Being part of a research cooperation “Immersive Storytelling” from our schoo
 Four groups among the master students who were responsible for creating the story which included constructing decors, acting and filming. We were to experiment(experiments – link) if certain ideas were possible, aiding with the recording and assemble all the shots in that way the story can be told immersive.
 
 From the four groups where thus four stories created, from which we will chose one to analyze for further research. A quick list of the projects and ideas:
-* Room Cleanup: in this project the users looks around in a old dirty abandoned room. The more the user looks around, the cleaner the room will get until it’s completely cleaned (without the user seeing the changes happening) as if someone cleaned and inhabited the room. 
-* Coffee Ritual: in this project the students played with the same room in different scenarios where the user sits in the middle of the room and coffee is getting prepared in a very absurd way for the user to drink. For each action to make coffee is done in a different scene and room, but the user won’t see the change of rooms. After the last scene is played, the scenario will be played infinite further, where the ‘first’ scene follows precisely on the last one.
-* Doctor’s Office: here you are subject to certain vague experiments in the virtual reality world, with impulses given from the real world outside. You wake up in a strange room covered with plastic and a strange doctor and his assistant. Then the doctor will take certain actions to the subject, which includes impulses from the real world. Depending on how you react to certain things, the story will adapt.
-* Black Room(link): in this room everything is black where strange and vague things happen. The room fills with smoke, lights up, goes completely dark, people start walking on the ceiling, puppets are everywhere, strange things happen wherever you look so that you get really disorientated and confused. 
+* **Room Cleanup**: in this project the users looks around in a old dirty abandoned room. The more the user looks around, the cleaner the room will get until it’s completely cleaned (without the user seeing the changes happening) as if someone cleaned and inhabited the room. 
+* **Coffee Ritual**: in this project the students played with the same room in different scenarios where the user sits in the middle of the room and coffee is getting prepared in a very absurd way for the user to drink. For each action to make coffee is done in a different scene and room, but the user won’t see the change of rooms. After the last scene is played, the scenario will be played infinite further, where the ‘first’ scene follows precisely on the last one.
+* **Doctor’s Office**: here you are subject to certain vague experiments in the virtual reality world, with impulses given from the real world outside. You wake up in a strange room covered with plastic and a strange doctor and his assistant. Then the doctor will take certain actions to the subject, which includes impulses from the real world. Depending on how you react to certain things, the story will adapt.
+* **Black Room**(link): in this room everything is black where strange and vague things happen. The room fills with smoke, lights up, goes completely dark, people start walking on the ceiling, puppets are everywhere, strange things happen wherever you look so that you get really disorientated and confused. 
 
 The project we chose is Black Room, since it was the most variant and difficult project to put together. Further research of this on the Black Room Wiki page.
 
@@ -43,8 +43,8 @@ Next challenges then were:
 * * Something in the video happened
 * Making a sequence according the storyline for the shots to change
 * Performance issues:
-* * Loading all shots in the beginning slows down the program
-* * Storing the project on certain places (see tips&tricks)
+ * * Loading all shots in the beginning slows down the program
+ * * Storing the project on certain places (see tips&tricks)
 * Adding sounds to the virtual world
 * Adding 3D sounds in the virtual world
 * Rotating and positioning of the shots
