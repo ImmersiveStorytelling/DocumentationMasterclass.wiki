@@ -39,8 +39,8 @@ Next challenges then were:
 * Switch between shots (spheres)
 * Switch shots after looking at a certain direction
 * Make it only possible to change a shot after a certain condition has been fulfilled:
-* * Certain object is seen
-* * Something in the video happened
++ Certain object is seen
++ Something in the video happened
 * Making a sequence according the storyline for the shots to change
 * Performance issues:
  * * Loading all shots in the beginning slows down the program
