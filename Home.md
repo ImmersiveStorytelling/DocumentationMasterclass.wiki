@@ -2,13 +2,13 @@ In this project we try to get more understanding about Virtual Reality and how t
 
 Being part of a research cooperation “Immersive Storytelling” from our schools, our job was to research how to work with 360degrees videos in Unity and gather information both technically and psychology to create a deep immersion in a virtual reality story.
 
-Four groups among the master students who were responsible for creating the story which included constructing decors, acting and filming. We were to experiment(experiments – link) if certain ideas were possible, aiding with the recording and assemble all the shots in that way the story can be told immersive.
+Four groups among the master students who were responsible for creating the story which included constructing decors, acting and filming. We were to experiment([Experiments](https://github.com/ImmersiveStorytelling/Documentation/wiki/Experiments)) if certain ideas were possible, aiding with the recording and assemble all the shots in that way the story can be told immersive.
 
 From the four groups where thus four stories created, from which we will chose one to analyze for further research. A quick list of the projects and ideas:
 * **Room Cleanup**: in this project the users looks around in a old dirty abandoned room. The more the user looks around, the cleaner the room will get until it’s completely cleaned (without the user seeing the changes happening) as if someone cleaned and inhabited the room. 
 * **Coffee Ritual**: in this project the students played with the same room in different scenarios where the user sits in the middle of the room and coffee is getting prepared in a very absurd way for the user to drink. For each action to make coffee is done in a different scene and room, but the user won’t see the change of rooms. After the last scene is played, the scenario will be played infinite further, where the ‘first’ scene follows precisely on the last one.
 * **Doctor’s Office**: here you are subject to certain vague experiments in the virtual reality world, with impulses given from the real world outside. You wake up in a strange room covered with plastic and a strange doctor and his assistant. Then the doctor will take certain actions to the subject, which includes impulses from the real world. Depending on how you react to certain things, the story will adapt.
-* **Black Room**(link): in this room everything is black where strange and vague things happen. The room fills with smoke, lights up, goes completely dark, people start walking on the ceiling, puppets are everywhere, strange things happen wherever you look so that you get really disorientated and confused. 
+* **[Black Room](https://github.com/ImmersiveStorytelling/Documentation/wiki/Black-Room)**: in this room everything is black where strange and vague things happen. The room fills with smoke, lights up, goes completely dark, people start walking on the ceiling, puppets are everywhere, strange things happen wherever you look so that you get really disorientated and confused. 
 
 The project we chose is Black Room, since it was the most variant and difficult project to put together. Further research of this on the Black Room Wiki page.
 
@@ -32,7 +32,7 @@ Trying to tell a story in VR as immersive as possible, we had to adapt ourselves
 
 Another big challenge was how to switch between two shots without the user noticing the video changed shots. This brought many difficulties. First of all, we had to make sure that when the one shot changed to the next, the user didn´t get to see this wherever he/she was looking at. This required for when the shot had to change, that at that moment the shot (where the user is looking at) was exactly the same as the beginning of the next shot. To accomplish this there may be absolutely no movement, appearing/disappearing objects/persons, change of lightning, settings of the camera and certainly no displacement of the camera that records the different shots (unless otherwise intended).
 
-Once we had the recordings, we had to make it possible for the video to be played inside the virtual reality. For converting the recordings to a proper video format we could us in Unity (more explanation here) we used ffmpeg(link) to divide the video in frames, so then we could use these frames with HPV-Creator(link) to create a video format which could be played in Unity.
+Once we had the recordings, we had to make it possible for the video to be played inside the virtual reality. For converting the recordings to a proper video format we could us in Unity (more explanation here) we used [ffmpeg](https://github.com/ImmersiveStorytelling/Documentation/wiki/Tools) to divide the video in frames, so then we could use these frames with [HPV-Creator](https://github.com/ImmersiveStorytelling/Documentation/wiki/Tools) to create a video format which could be played in Unity.
 
 Next challenges then were:
 * Play video in Unity (spheres)
@@ -58,7 +58,7 @@ To get this project to a good ending, we had to use specific technology that mee
      * Since the stories can’t react the same on different users, we needed to make the program possible to react to user input by programming certain actions. Therefore we used C# in Unity, which makes it possible to attach Scripts to game objects that handles the user input and adapts to it.
 * Camera: Garmin 360degrees
 * Converting programs: 
-     * Ffmpeg (link)
-     * HPV Creator (link)
+     * [ffmpeg](https://github.com/ImmersiveStorytelling/Documentation/wiki/Tools)
+     * [HPV-Creator](https://github.com/ImmersiveStorytelling/Documentation/wiki/Tools)
 * Starting code:
      * Spheres: given to us by Tom Peeters
