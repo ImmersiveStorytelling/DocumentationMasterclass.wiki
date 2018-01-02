@@ -39,12 +39,12 @@ Next challenges then were:
 * Switch between shots (spheres)
 * Switch shots after looking at a certain direction
 * Make it only possible to change a shot after a certain condition has been fulfilled:
-+ Certain object is seen
-+ Something in the video happened
+     * Certain object is seen
+     * Something in the video happened
 * Making a sequence according the storyline for the shots to change
 * Performance issues:
- * * Loading all shots in the beginning slows down the program
- * * Storing the project on certain places (see tips&tricks)
+     * Loading all shots in the beginning slows down the program
+     * Storing the project on certain places (see tips&tricks)
 * Adding sounds to the virtual world
 * Adding 3D sounds in the virtual world
 * Rotating and positioning of the shots
@@ -55,10 +55,10 @@ Next challenges then were:
 To get this project to a good ending, we had to use specific technology that meets our requirements.
 * Virtual Reality set: HTC Vive
 * Virtual Reality development software: Unity
-* * Since the stories can’t react the same on different users, we needed to make the program possible to react to user input by programming certain actions. Therefore we used C# in Unity, which makes it possible to attach Scripts to game objects that handles the user input and adapts to it.
+     * Since the stories can’t react the same on different users, we needed to make the program possible to react to user input by programming certain actions. Therefore we used C# in Unity, which makes it possible to attach Scripts to game objects that handles the user input and adapts to it.
 * Camera: Garmin 360degrees
 * Converting programs: 
-* * Ffmpeg (link)
-* * HPV Creator (link)
+     * Ffmpeg (link)
+     * HPV Creator (link)
 * Starting code:
-* * Spheres: given to us by Tom Peeters
+     * Spheres: given to us by Tom Peeters
