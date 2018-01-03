@@ -141,9 +141,7 @@ private void setFilm(byte node, int startPos, bool direction)
 
 ### <a name="rotating-video"> Rotating Video
 
-With this we were able to switch the room upside down so that it looked like the actors were walking on the ceiling. For this we use HPV_Manager.
-
-See [here](https://github.com/ImmersiveStorytelling/Documentation/wiki/HPV_Manager) for the code.
+With this we were able to switch the room upside down so that it looked like the actors were walking on the ceiling. For this we adjusted the rotating variables of the sphere.
 
 ### <a name="reversing-video"> Reversing Video
 
