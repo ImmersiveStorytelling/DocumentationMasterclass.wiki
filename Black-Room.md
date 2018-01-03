@@ -58,9 +58,9 @@ Dark side ![Legend](https://github.com/ImmersiveStorytelling/Documentation/blob/
  
 ### <a name="rotating-video"> Rotating video
 
-At a certain moment you will see the actors going in the dark side of the room. Once they’re in they can’t be seen, and then once the user after following (or after being bored because nothing is happening in the lights side) looks to the dark side, we turned the next shot upside down (by using Node_manager – link) as it looked like when the actors came back in the light, they were walking on the ceiling.
+At a certain moment you will see the actors going in the dark side of the room. Once they’re in they can’t be seen, and then once the user after following (or after being bored because nothing is happening in the lights side) looks to the dark side, we turned the next shot upside down as it looked like when the actors came back in the light, they were walking on the ceiling.
 
-For code see [here](https://github.com/ImmersiveStorytelling/Documentation/wiki/HPV_Manager).
+This is easy to do by just adjusting the rotation variables on the sphere in the UI.
 
 ### <a name="reversing-video"> Reversing video
 
