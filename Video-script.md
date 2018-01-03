@@ -5,9 +5,15 @@ This script will be the brain behind the story. It creates, detects and handles 
 * [On Startup](#startup)
      * [Angles and Shots](#angles-and-shots)
      * [Creating Spheres](#creating-spheres)
-* [Set Video](#set-video)
+* [Managing Video](#managing-video)
+     * [Set Video](#set-video)
+     * [Rotating Video](#rotating-video)
+     * [Reversing Video](#reversing-video)
 * [Checking Angles](#checking-angles)
 * [Switch shots on direction of sight](#switch-on-direction)
+* [Action after Action](#action-after-action)
+     * [Timer](#timer)
+     * [Seen Object](#seen-object)
 
 ## <a name="startup"> On Startup
 
@@ -118,8 +124,9 @@ On startup the program will create the shots attached with the correct shots.
         }
     }
 ```
+## <a name="managing-video"> Managing Video
 
-## <a name="set-video"> Set Video
+### <a name="set-video"> Set Video
 
 With this function we can set a video by node (number of shot), startPos (position by frames to start from), and the direction (true =  forward, false = reverse).
 
@@ -131,6 +138,18 @@ private void setFilm(byte node, int startPos, bool direction)
         g.GetComponent<HPV_Manager>().setDirection(node, direction);
     }
 ```
+
+### <a name="rotating-video"> Rotating Video
+
+With this we were able to switch the room upside down so that it looked like the actors were walking on the ceiling. For this we use HPV_Manager.
+
+See [here](https://github.com/ImmersiveStorytelling/Documentation/wiki/HPV_Manager) for the code.
+
+### <a name="reversing-video"> Reversing Video
+
+Here we are possible to play a video backwards, which we used in the first shot of [Black Room](https://github.com/ImmersiveStorytelling/Documentation/wiki/Black-Room). For this we use HPV_Manager.
+
+See [here](https://github.com/ImmersiveStorytelling/Documentation/wiki/HPV_Manager) for the code.
 
 ## <a name="checking-angles"> Checking Angles
 
@@ -196,6 +215,75 @@ void Update()
         }
 }
 ```
+
+## <a name="action-after-action"> Action after Action
+
+In some cases where the user has to look at a certain angle to switch shots, it would already change before an important aspect of the story was played. We made it sure that after a certain action happened, that only from then the detection could be triggered on the angle to switch to the next shot.
+
+We have used two ways to do so.
+
+### <a name="timer"> Timer
+
+In many cases, you want first of all to play the video to a certain point before it is able to switch to the next shot.
+
+Since we use HPV for managing video's, our timer depends on the frames that play in ms. By placing a debug log like the next line of code, we can see the current ms when the video is playing:
+
+``` javascript
+Debug.Log(GameObject.Find("[CameraRig]").GetComponent<HPV_Manager>().getPositionMs(shot)); 
+//shot is the number of position in the array for which video you want to find the time
+``` 
+If then we found the time untill the video has to play, we use the next code for detecting on the angle:
+
+``` javascript
+private bool step4Finished = false;
+
+if (GameObject.Find("[CameraRig]").GetComponent<HPV_Manager>().getPositionMs(3) >= 45000)
+        {
+            step4Finished = true;
+        }
+
+if (switchAngles[step] != eulerAngEnum.none)
+        {
+            if(step == 3)
+            {
+                if(step4Finished)
+                {
+                    checkAngles();
+                }
+            }
+        }
+```
+
+### <a name="seen-object"> Seen Object
+
+We had a shot where something important had to be seen before it was allowed to change to the next shot. To prevent the program from already detecting and switching to the next shot before the object was seen, we simply used a boolean.
+
+``` javascript
+private bool charlotteSeen = false;
+
+if (step == 2)
+        {
+            //Charlotte was sitting to a side which we used for detection
+            if (yAngle > (eulerAngArr[2] - 10) && yAngle < (eulerAngArr[2] + 10)) 
+            {
+                charlotteSeen = true;
+            }
+        }
+
+if (switchAngles[step] != eulerAngEnum.none)
+        {
+            if(step == 2)
+            {
+                if(charlotteSeen)
+                {
+                    checkAngles();
+                    setFilm(3, 18000, true);
+                }
+            }
+       }
+```
+
+
 
 
 
