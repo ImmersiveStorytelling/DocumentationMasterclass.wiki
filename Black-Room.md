@@ -28,14 +28,20 @@ The different actions we used on technical level are:
 ### <a name="switch-shot"> Switch shot on looking to direction
 By switching shots when the user looks to a dark side of the room, we could change shots without the user noticing it. The next shot could then be used in any way we wanted since it couldn’t be seen (for example turning the room upside down).
 
+For code see [here](https://github.com/ImmersiveStorytelling/Documentation/wiki/Video-script).
+
 ### <a name="action-first"> Make an action possible after another action occurred first
 * Timer
 
 In certain videos we had to wait untill a certain moment in the video to be possible to change the shot (lights going out, smoke disappeared, …). By putting a timer on the shot, we could make it possible once the timer ran out, the shot would be able to change.
 
+For code see [here](https://github.com/ImmersiveStorytelling/Documentation/wiki/Video-script).
+
 * Something that first must be seen
 
 In a video there is a girl sitting in the corner, but because the user can look in different directions (on which the programs reacts to undertake an action) it sometimes happened he/she did not see the girl when the shot changed, leaving an important piece of the story out. We then made sure that the girl must first be seen to be able to change to the next shot.
+
+For code see [here](https://github.com/ImmersiveStorytelling/Documentation/wiki/Video-script).
 
 ### <a name="fading-lights"> Using fading lights 
 
@@ -45,17 +51,20 @@ Though the issue existed that the user must look into the complete darkside if t
 
 As we see in the left image, if the user doesn't look far enough, then the switching to the next shot won't be triggered because the user can still see a part of the light side of the room. Therefore the user must turn a big turn in order to trigger the switching of shots, like in the right image. 
 
-![https://github.com/ImmersiveStorytelling/Documentation/blob/master/Documentation/Images/br-fd-wrong.JPG](Bad) ![Good](https://github.com/ImmersiveStorytelling/Documentation/blob/master/Documentation/Images/br-fd-good.JPG)
-
+![Bad](https://github.com/ImmersiveStorytelling/Documentation/blob/master/Documentation/Images/br-fd-wrong.JPG) ![Good](https://github.com/ImmersiveStorytelling/Documentation/blob/master/Documentation/Images/br-fd-good.JPG)     Dark side ![Legend](https://github.com/ImmersiveStorytelling/Documentation/blob/master/Documentation/Images/bf-fd-legend.JPG) Light side
 
  
 ### <a name="rotating-video"> Rotating video
 
 At a certain moment you will see the actors going in the dark side of the room. Once they’re in they can’t be seen, and then once the user after following (or after being bored because nothing is happening in the lights side) looks to the dark side, we turned the next shot upside down (by using Node_manager – link) as it looked like when the actors came back in the light, they were walking on the ceiling.
 
+For code see [here](https://github.com/ImmersiveStorytelling/Documentation/wiki/HPV_Manager).
+
 ### <a name="reversing-video"> Reversing video
 
 In the first shot we wanted to start the room full with smoke which would slowly disappear. We put a smoke machine in the room, which filled the room, then reversed the video (with Node_manager) so that we got the desired effect.
+
+For code see [here](https://github.com/ImmersiveStorytelling/Documentation/wiki/HPV_Manager).
 
 ### <a name="settings-camera"> Proper settings of camera in darkness
 
@@ -64,3 +73,5 @@ Since we had to film mostly in the darkness, we noticed the quality of the video
 ### <a name="add-sound"> Add sound
 
 To add to the immersion of the story, we added the chosen music from the artist on the project.
+
+For code see [here](https://github.com/ImmersiveStorytelling/Documentation/wiki/Sounds).
