@@ -9,4 +9,5 @@
 > #### [HPV_Manager](https://github.com/ImmersiveStorytelling/Documentation/wiki/HPV_Manager)
 > #### [EventProcessor](https://github.com/ImmersiveStorytelling/Documentation/wiki/EventProcessor)
 > #### [SingletonService](https://github.com/ImmersiveStorytelling/Documentation/wiki/SingletonService)
+> #### [Sounds](https://github.com/ImmersiveStorytelling/Documentation/wiki/Sounds)
 #### [Tips & Tricks](https://github.com/ImmersiveStorytelling/Documentation/wiki/Tips-&-Tricks)
