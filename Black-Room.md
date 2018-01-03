@@ -51,7 +51,8 @@ Though the issue existed that the user must look into the complete darkside if t
 
 As we see in the left image, if the user doesn't look far enough, then the switching to the next shot won't be triggered because the user can still see a part of the light side of the room. Therefore the user must turn a big turn in order to trigger the switching of shots, like in the right image. 
 
-![Bad](https://github.com/ImmersiveStorytelling/Documentation/blob/master/Documentation/Images/br-fd-wrong.JPG) ![Good](https://github.com/ImmersiveStorytelling/Documentation/blob/master/Documentation/Images/br-fd-good.JPG)     Dark side ![Legend](https://github.com/ImmersiveStorytelling/Documentation/blob/master/Documentation/Images/bf-fd-legend.JPG) Light side
+![Bad](https://github.com/ImmersiveStorytelling/Documentation/blob/master/Documentation/Images/br-fd-wrong.JPG) ![Good](https://github.com/ImmersiveStorytelling/Documentation/blob/master/Documentation/Images/br-fd-good.JPG)
+Dark side ![Legend](https://github.com/ImmersiveStorytelling/Documentation/blob/master/Documentation/Images/bf-fd-legend.JPG) Light side
 
  
 ### <a name="rotating-video"> Rotating video
