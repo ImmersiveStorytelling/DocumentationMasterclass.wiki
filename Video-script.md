@@ -25,6 +25,10 @@ Here we will create all the shots for the story that are needed in correct order
 
 Since the room made it easy for us, we created an enum which made it faster for us to choose a side of the room to look to. To those sides we attached then the angle from where in the virtual reality the side was pointed to.
 
+As we see in the image below, the camera was not placed accordingly to the sides of the room. The reason of this was that where the two halves of the video stitches (camera has two lenses) there is a piece cut out of the 360° video (because of automatically stitching). By rotating the camera a bit, we could avoid important pieces of the room from being left out. However, this made that the angles towards the walls also had to be adjusted.
+
+![Room](https://github.com/ImmersiveStorytelling/Documentation/blob/master/Documentation/Images/code-vs-as-room.JPG) ![Legend](https://github.com/ImmersiveStorytelling/Documentation/blob/master/Documentation/Images/code-vs-as-legend.JPG)
+
 ``` javascript
 using System;
 using System.Collections;
