@@ -23,11 +23,13 @@ Here we will create all the shots for the story that are needed in correct order
 
 ### <a name="angles-and-shots"> Angles and Shots
 
-Since the room made it easy for us, we created an enum which made it faster for us to choose a side of the room to look to. To those sides we attached then the angle from where in the virtual reality the side was pointed to.
+Since the room made it easy for us, we created a way which made it easy for us to choose a side of the room to look to in the code. To those sides we attached the angle from where in the virtual reality the side was directed to (relative to the direction of the Camera Rig).
 
-As we see in the image below, the camera was not placed accordingly to the sides of the room. The reason of this was that where the two halves of the video stitches (camera has two lenses) there is a piece cut out of the 360° video (because of automatically stitching). By rotating the camera a bit, we could avoid important pieces of the room from being left out. However, this made that the angles towards the walls also had to be adjusted.
+As we see in the image below, the camera was not placed accordingly to the sides of the room. The reason of this was that where the two halves of the video meet (camera has two lenses), there is a piece cut out of the 360° video because of automatically stitching of the camera. By rotating the camera a bit, we could avoid important pieces of the room from being left out. However, this made that the angles towards the walls also had to be adjusted.
 
 ![Room](https://github.com/ImmersiveStorytelling/Documentation/blob/master/Documentation/Images/code-vs-as-room.JPG) ![Legend](https://github.com/ImmersiveStorytelling/Documentation/blob/master/Documentation/Images/code-vs-as-legend.JPG)
+
+We created an enum with the absolute positions of the walls (front, right, back, left), which then we could use fast for programming a position to look at. To those enums we linked an array (EulerAngArr) which held the angles relative to the direction of the Camera Rig so that the front wall would be right in front of you and not rotated (by 10° to the left in this case).
 
 ``` javascript
 using System;
