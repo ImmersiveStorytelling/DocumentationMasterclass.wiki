@@ -54,7 +54,7 @@ Next challenges then were:
 
 To get this project to a good ending, we had to use specific technology that meets our requirements.
 * Virtual Reality set: HTC Vive
-* Virtual Reality development software: Unity
+* Virtual Reality development software: [Unity](https://github.com/ImmersiveStorytelling/Documentation/wiki/Tools)
      * Since the stories can’t react the same on different users, we needed to make the program possible to react to user input by programming certain actions. Therefore we used C# in Unity, which makes it possible to attach Scripts to game objects that handles the user input and adapts to it.
 * Camera: Garmin 360°
 * Converting programs: 
