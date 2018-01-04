@@ -21,4 +21,20 @@ You can for example couple the ffmpeg-commands so that it'll convert all your vi
 `ffmpeg -i video1ToConvert.mp4 -f image2 /pathToFolder1/nameOfImageSequence1-%06d.png && ffmpeg -i video2ToConvert.mp4 -f image2 /pathToFolder2/nameOfImageSequence2-%06d.png`  
 When the first command is completed, it will automatically begin to convert the second video (the second command, after the &&)  
 ***  
+## Stitching
+When you choose for the camera to automatically stitch the video, you have to keep in mind that where the two halves meet, a piece of the video is being cut out. This is important for the placement of the camera.
+
+So when an object or a person stands right in that stitch, it will look deformed and incomplete which may be an issue for the story. This also counts for moving objects that move through the stitch. You will clearly see the stitch and will have a weird conversion when the object moves from one half to the other half.
+
+An option to avoid this, is by acquiring a software tool to manually stitch the video. Or by buying a 360° with just one lens.
+***
+## Filming with Garmin 360°
+When filming in automatically stitch mode with the Garmin camera, the quality will be maximum 4K as an mp4-file. When you do want to manually stitch the video, it is possible to film videos in 5,7K in raw format.
+***
+## Moving around of the user
+One of the biggest challenges was still to get people looking around as much as possible in the virtual world. At the event, we noticed that people do look around, but don't have the reflex to turn around completely which at times may be necessary. 
+
+Be sure to encourage and attract people to look around.
+
+During the development, we found that when a person must be seated for the video, they rotate around more when sitting on a rotatable chair instead of a fixed chair where looking behind isn't very comfortable. So always keep into account that not by only distractions, but also by the comfort of movements of the user will make the user want to look around more.
 
