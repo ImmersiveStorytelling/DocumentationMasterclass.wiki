@@ -19,3 +19,7 @@ A good idea is when setting an angle to look at, to detect between +10° and -10
 ## Changes on the ground when switching shots
 
 Not only can you look sideways, but also upside and down. Be careful when recording two different video's with changes, that nothing right under the user changes since it can be seen from there. 
+
+## Adjusting Variables on Running Time
+
+When you are running the program, you can adjust variables in Unity. By stopping the program, the variables will reset back to the variables to those when it started. So whenever you have to adjust a variable permanently, you have to do this when the program is not running.
