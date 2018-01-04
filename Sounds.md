@@ -1,6 +1,6 @@
-Adding sounds to Virtual Reality can really deepen the immersion in the story.
+Adding sounds to Virtual Reality can really deepen the immersion of the story.
 
-two ways are possible to do that, via the UI and programmatically. Since we lacked time to do it programmatically, we added music through UI.
+Two ways are possible to do that, via the UI and programmatically. Since we lacked time to do it programmatically, we added music through UI.
 
 ## UI in Unity
 
