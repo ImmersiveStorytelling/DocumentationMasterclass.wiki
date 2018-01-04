@@ -3,7 +3,7 @@ Here is a list of things we came across that may be an issue or a big help:
 * [SSD](#ssd)
 * [25 fps vs 29.97 fps](#fps)
 * [Ubuntu sub-system ](#ubuntu)
-* [Time](#time)
+* [Time Converting Files](#time)
 * [Stitching](#stitching)
 * [Filming with Garmin 360°](#garmin)
 * [Ending of each Shot](#ending-shot)
@@ -31,7 +31,7 @@ You have two possible solutions:
 When you are running a Windows 10, use the built-in Ubuntu sub-system for converting the videos with FFmpeg.  
 It seems to be running faster than in Windows' command prompt.  
 
-### <a name="time"> Time  
+### <a name="time"> Time Converting Files
 
 The converting of (big) videos takes quite a lot of time.  
 Takes this into account!  
