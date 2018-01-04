@@ -93,7 +93,7 @@ public class startUp : MonoBehaviour
 
 ### <a name="creating-spheres"> Creating Spheres
 
-On startup the program will create the shots attached with the correct shots.
+On startup the program will create the shots attached with the correct shots. We will only on start loading the first three spheres with attached shots, so that the program doesn't slow down too much. Whenever a shot changes to the next, another following sphere will be loaded into the program.
 
 ``` javascript
     void Start()
@@ -124,6 +124,9 @@ On startup the program will create the shots attached with the correct shots.
         }
     }
 ```
+
+We set the status of all loaded spheres on 'false'. On the running program, we can then choose to set a sphere on 'true' so that the sphere with the shot will be visible to the user. In this way only one sphere will be active during the story (if we set the previous sphere back on 'false' when we switch to the next sphere).
+
 ## <a name="managing-video"> Managing Video
 
 ### <a name="set-video"> Set Video
@@ -145,9 +148,11 @@ With this we were able to switch the room upside down so that it looked like the
 
 ### <a name="reversing-video"> Reversing Video
 
-Here we are possible to play a video backwards, which we used in the first shot of [Black Room](https://github.com/ImmersiveStorytelling/Documentation/wiki/Black-Room). For this we use HPV_Manager.
+Here we are possible to play a video backwards, which we used in the first shot of [Black Room](https://github.com/ImmersiveStorytelling/Documentation/wiki/Black-Room). For this we use [HPV_Manager](https://github.com/ImmersiveStorytelling/Documentation/wiki/HPV_Manager).
 
 See [here](https://github.com/ImmersiveStorytelling/Documentation/wiki/HPV_Manager) for the code.
+
+(Tip: because the video is reversed, the time also will be reversed of the video. So when using HPV_Manager for including a [timer](#timer), remember that now 0ms is the end of the video, and the length of the video in ms is the starting point.)
 
 ## <a name="checking-angles"> Checking Angles
 
@@ -224,18 +229,18 @@ We have used two ways to do so.
 
 In many cases, you want first of all to play the video to a certain point before it is able to switch to the next shot.
 
-Since we use HPV for managing video's, our timer depends on the frames that play in ms. By placing a debug log like the next line of code, we can see the current ms when the video is playing:
+Since we use HPV for managing video's, our timer depends on the frames that plays in ms. By placing a debug log like the next line of code, we can see the current ms when the video is playing:
 
 ``` javascript
 Debug.Log(GameObject.Find("[CameraRig]").GetComponent<HPV_Manager>().getPositionMs(shot)); 
 //shot is the number of position in the array for which video you want to find the time
 ``` 
-If then we found the time untill the video has to play, we use the next code for detecting on the angle:
+If then we found the time until the video has to play, we use the next code for detecting on the angle:
 
 ``` javascript
 private bool step4Finished = false;
 
-if (GameObject.Find("[CameraRig]").GetComponent<HPV_Manager>().getPositionMs(3) >= 45000)
+if (GameObject.Find("[CameraRig]").GetComponent<HPV_Manager>().getPositionMs(3) >= 45000) //ms to play to
         {
             step4Finished = true;
         }
