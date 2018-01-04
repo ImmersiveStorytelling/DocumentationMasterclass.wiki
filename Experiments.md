@@ -46,12 +46,12 @@ In a building with three floors with the same room (but different interiors) we 
 
 ### Result:
 
-The effect was interesting in that way it isn’t disorienting since the layout of the room stays the same but only interior changes. It brought an interesting experience, which was then followed up by the Coffee Ritual project by the master Class “Show and Tell”.
+The effect was interesting in that way it isn’t disorienting since the layout of the room stays the same but only interior changes. It brought an interesting experience, which was then followed up by the [Coffee Ritual project](https://github.com/ImmersiveStorytelling/Documentation/wiki) by the master Class “Show and Tell”.
 
 ## <a name="fireplace"></a> Fireplace
 ### What:
 
-We wanted to see if it was possible to set a certain sound in some position, and so when the user moves, the sounds changes so that it seems to stay in one position. The user would always hear the correct direction of the sounds wherever he/she is looking at.
+We wanted to see if it was possible to set a certain sound in some position, and so when the user moves, the sound changes so that it seems to stay in one position. The user would always hear the correct direction of the sounds wherever he/she is looking at.
 
 ### How:
 
