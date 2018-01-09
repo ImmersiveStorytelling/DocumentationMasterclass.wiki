@@ -42,7 +42,7 @@ When the first command is completed, it will automatically begin to convert the 
     
 ### <a name="stitching"> Stitching
 
-When you choose for the camera to automatically stitch the video, you have to keep in mind that where the two halves meet, a piece of the video is being cut out. This is important for the placement of the camera.
+When you chose for the camera to automatically stitch the video, you have to keep in mind that where the two halves meet, a piece of the video is being cut out. This is important for the placement of the camera.
 
 So when an object or a person stands right in that stitch, it will look deformed and incomplete which may be an issue for the story. This also counts for moving objects that move through the stitch. You will clearly see the stitch and will have a weird conversion when the object moves from one half to the other half.
 
