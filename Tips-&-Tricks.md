@@ -63,7 +63,7 @@ During the development, we found that when a person must be seated for the video
 
 On default, a video in a sphere will keep looping if nothing happens. This can be quite inconvenient for stories.
 
-For example, when you have a shot of one minute long awhere a lot of thing happen and the program waits for the user to turn around, it may well be possible the user doesn't has the reflex to look to the correct angle. If then the minute finishes, the movie will start over. This is something that may not happen.
+For example, when you have a shot of one minute long where a lot of things happen and the program waits for the user to turn around, it may well be possible the user doesn't has the reflex to look to the correct angle. If then the minute finishes, the movie will start over. This is something that may not happen.
 
 A solution for this is to make sure that for every shot you record you end with a static end, so that when the video ends, the program sets it on pause. This way the video won't be played over and nothing changes untill the user looks towards the correct angle out of boredom.
 
