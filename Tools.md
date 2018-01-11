@@ -39,3 +39,5 @@ You should add the `EventProcessor.cs`, `HPV_Manager.cs` and `SingletonService.c
 Then you add the `HPV_Node.cs` to a Sphere you created in your scene.  
 When you place your .hpv-file in the Assets-folder of you Unity project and edit the Filename in the HPV_node.cs, the video should work out of the box.  
 In code, you'll be able to edit the speed of playing, the direction the film plays... but that will be explaned in the [Code-wiki](https://github.com/ImmersiveStorytelling/Documentation/wiki/Code).
+
+Another more effecient solution is to see if it's possible to place mp4 video's in the code, so that converting the files isn't needed anymore. We used the above listed tools because five years ago there wasn't much virtual reality support. Unity didn't support 360° mp4 video files. Now they do. This needs some further research.
