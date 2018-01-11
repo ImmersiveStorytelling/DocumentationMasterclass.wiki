@@ -52,6 +52,10 @@ An option to avoid this, is by acquiring a software tool to manually stitch the 
 
 When filming in automatically stitch mode with the Garmin camera, the quality will be maximum 4K as an mp4-file. When you do want to manually stitch the video, it is possible to film videos in 5,7K in raw format.
 
+**Warning!**
+
+While shooting video's, the battery empties very fast. Make sure you the brattery is completely charged before you start shooting and have extra batteries or be able to charge the camera between shots. 
+
 ### <a name="moving"> Moving around of the user
 One of the biggest challenges was still to get people looking around as much as possible in the virtual world. At the event, we noticed that people do look around, but don't have the reflex to turn around completely which at times may be necessary. 
 
