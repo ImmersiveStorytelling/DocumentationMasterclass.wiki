@@ -38,7 +38,7 @@ The result was quite good and clear. The only issue that needs to be worked arou
 ## <a name="multiple-floors"></a> Multiple floors 
 ### What:
 
-Here we wanted to see the effect of switching three different rooms which were constructed in the same way by immediately switching between them. Also we could see and meet the certain errors by not being able set the camera accurately enough.
+Here we wanted to see the effect of switching three different rooms which were constructed in the same way by immediately switching between them. Also we could see and meet the certain errors by not being able to set the camera accurately enough.
 
 ### How:
 
