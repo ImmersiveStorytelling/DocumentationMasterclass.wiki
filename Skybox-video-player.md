@@ -13,10 +13,10 @@ Now you can create a script in attached to the camerarig. This script should hav
 Inside this script you can now control the video player with the [Unity Video Player scripting API](https://docs.unity3d.com/ScriptReference/Video.VideoPlayer.html)
 
 example the startVideo function 
-`
+``` javascript
 private void startVideo(int num)
-    {
-        vPlayer.url = "Assets/" + num.ToString() + ".MP4";
-        vPlayer.Play();
-    }
-`
+{
+    vPlayer.url = "Assets/" + num.ToString() + ".MP4";
+    vPlayer.Play();
+}
+```
