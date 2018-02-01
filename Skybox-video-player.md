@@ -8,6 +8,8 @@ To add the videoPlayer in Unity following steps are needed:
 5. drag and drop the created render texture into the texture field of the newly created material.
 6. last you should assign this material as the skybox material `Window >> Lighting >> Settings`
 
+The shader of the Video material should be set to Skybox/panoramic
+
 Now you can create a script in attached to the camerarig. This script should have a public variable of the type VideoPlayer so you can drag the video player into it. 
 
 Inside this script you can now control the video player with the [Unity Video Player scripting API](https://docs.unity3d.com/ScriptReference/Video.VideoPlayer.html)
