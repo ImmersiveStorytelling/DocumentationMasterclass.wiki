@@ -11,3 +11,4 @@
 > #### [SingletonService](https://github.com/ImmersiveStorytelling/Documentation/wiki/SingletonService)
 > #### [Sounds](https://github.com/ImmersiveStorytelling/Documentation/wiki/Sounds)
 #### [Tips & Tricks](https://github.com/ImmersiveStorytelling/Documentation/wiki/Tips-&-Tricks)
+#### [Skybox Video Player] (https://github.com/ImmersiveStorytelling/Documentation/wiki/Skybox-video-player)
