@@ -8,7 +8,9 @@ This is the code we used for telling the [Black Room](https://github.com/Immersi
 * [SingletonService](https://github.com/ImmersiveStorytelling/Documentation/wiki/SingletonService)
 * [Sounds](https://github.com/ImmersiveStorytelling/Documentation/wiki/Sounds)
 
-Full code:
+For refactored code, [click here!](#refactor)
+
+### Full code:
 
 ``` javascript
 using System;
@@ -265,3 +267,8 @@ public class startUp : MonoBehaviour {
 
 ```
 
+### <a name="refactor"> Refactored Code
+
+``` javascript
+
+```
